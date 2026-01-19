@@ -1,0 +1,233 @@
+* {
+    margin: 0;
+}
+
+.container {
+
+    height: 200vh;
+    background-color: rgba(0, 0, 0, 0.223);
+    background-image: url('https://i.pinimg.com/736x/31/5c/99/315c997853bd64a2f6f8fb8ca2f3eab6.jpg');
+    background-repeat: no-repeat;
+    background-size: cover;
+    background-position: center;
+    background-blend-mode: darken;
+    font-family: "Bebas Neue";
+    padding: 20px;
+    z-index: 10;
+    color: aliceblue;
+
+
+
+}
+
+.container>.navbar {
+    display: flex;
+    justify-content: space-between;
+    height: 10vh;
+
+    padding: 0px 20px;
+
+}
+
+.navbar>.left {
+    display: flex;
+    font-size: 25px;
+    color: white;
+    gap: 40px;
+    z-index: 100;
+
+    width: 400px;
+
+    justify-content: center;
+    align-items: center;
+}
+
+.left>.link>a {
+    text-decoration: none;
+    color: white;
+}
+
+.left>.link>a:hover {
+    text-decoration: none;
+    color: rgb(161, 161, 161);
+}
+
+.link {
+    display: flex;
+    gap: 20px;
+    align-items: center;
+    justify-content: center;
+}
+
+
+.navbar>.right {
+    display: flex;
+    gap: 30px;
+    align-items: center;
+}
+
+.right>button {
+    padding: 8px 20px;
+    background: transparent;
+    color: white;
+    border: 2px solid white;
+    border-radius: 5px;
+
+
+}
+
+.right>button:hover {
+    padding: 8px 20px;
+    background: transparent;
+    backdrop-filter: blur(20px);
+    color: white;
+    border: 2px solid white;
+    border-radius: 5px;
+
+
+}
+
+.navbar>.right>.icon>.cart>i {
+    font-size: 25px;
+    color: white;
+
+
+}
+
+.cart {
+    display: flex;
+    height: 100%;
+    justify-content: center;
+    align-items: center;
+}
+
+.navbar>.right>.icon {
+
+    position: relative;
+
+    width: 50px;
+    height: 60px;
+}
+
+.icon>p {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    width: 20px;
+    height: 20px;
+    position: absolute;
+    top: 0;
+    right: 0;
+
+    background-color: red;
+    border-radius: 50%;
+
+}
+
+.group-box {
+    display: grid;
+    height: 200vh;
+
+    grid-template-columns: repeat(3, 1fr);
+    grid-template-rows: repeat(3, 1fr);
+    gap: 40px;
+}
+
+.box:nth-child(1) {
+    grid-column: span 2;
+    display: flex;
+    align-items: end;
+    padding-bottom: 50px;
+
+}
+
+.box:nth-child(2) {
+    display: flex;
+    align-items: end;
+    justify-content: center;
+}
+
+.box:nth-child(3) {
+    grid-column: span 2;
+}
+
+.tree-box {
+    width: 400px;
+    height: 400px;
+    backdrop-filter: blur(30px);
+    border: 2px solid white;
+    border-radius: 30px;
+
+}
+
+.image {
+    display: flex;
+    justify-content: center;
+    align-items: start;
+    margin-top: -100px;
+
+
+}
+
+.image>img {
+    width: 350px;
+}
+
+.btn {
+    display: flex;
+    justify-content: center;
+
+    height: 30%;
+    align-items: center;
+
+}
+
+.btn>button {
+    width: 80%;
+    height: 60px;
+    padding: 20px 0px;
+    border-radius: 20px;
+    border: none;
+    font-size: 16px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 20px;
+}
+
+.box:nth-child(3) {
+    margin-top: 100px;
+
+
+
+    img {
+        border-radius: 20px;
+        border: 1px solid white;
+        margin-top: 10px;
+    }
+
+}
+
+.box:nth-child(4) {
+    margin-top: 100px;
+
+    display: flex;
+    flex-direction: column;
+    gap: 35px;
+
+}
+
+.box:nth-child(4)>.blure {
+    width: 100%;
+    height: 25%;
+    border-radius: 20px;
+    backdrop-filter: blur(20px);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 20px;
+    border: 1px solid white;
+    font-size: 25px;
+
+}
+
